@@ -1,5 +1,5 @@
 # Overview
-DMT Explore is an executable jar file that will produce a tab delimited file containing all applications, versions and packages for the CAST Delivery Management Tool.  The tool is for reference purpose only and will NOT update any part of the deliver folder.  
+DMT Explore is an executable jar file that produces a tab delimited file containing all applications, versions and packages for the CAST Delivery Management Tool.  The tool is for reference purpose only and will NOT update any part of the deliver folder.  
 
 ## Target audience
 This tool is to be used by the CAST CAST Delivery Specialist or onsite administrator. The user will need a working knowledge of the onsite CAST AIP environment.  
